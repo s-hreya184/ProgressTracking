@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30 05:55:18 UTC",
+    "last_updated": "2026-11-30 20:46:00 UTC",
     "total_participants": 204,
     "active_profiles": 204,
     "missing_urls": 0,
     "issues": 0,
-    "total_badges_earned": 1415,
-    "elapsed_seconds": 22.7
+    "total_badges_earned": 1416,
+    "elapsed_seconds": 26.4
   },
   "mentors": [
     {
@@ -180,6 +180,16 @@
       "completion_rate": 50.0
     },
     {
+      "name": "Savani Bhosekar",
+      "total_mentees": 4,
+      "total_badges": 31,
+      "completed_milestone": 3,
+      "in_progress": 1,
+      "not_started": 0,
+      "missing_url": 0,
+      "completion_rate": 75.0
+    },
+    {
       "name": "Tanishka Khanapurkar",
       "total_mentees": 4,
       "total_badges": 31,
@@ -251,16 +261,6 @@
     },
     {
       "name": "Samiksha Deshmukh",
-      "total_mentees": 4,
-      "total_badges": 30,
-      "completed_milestone": 3,
-      "in_progress": 0,
-      "not_started": 1,
-      "missing_url": 0,
-      "completion_rate": 75.0
-    },
-    {
-      "name": "Savani Bhosekar",
       "total_mentees": 4,
       "total_badges": 30,
       "completed_milestone": 3,
@@ -464,7 +464,7 @@
     {
       "title": "The Basics of Google Cloud Compute",
       "image": "https://cdn.qwiklabs.com/9lB99Ij%2BMz%2FyOV0484V995beQHBMMCw0kimBFfZVtcM%3D",
-      "count": 148
+      "count": 149
     },
     {
       "title": "Configure Service Accounts and IAM Roles for Google Cloud",
@@ -6924,7 +6924,7 @@
       "phone": "",
       "mentor": "Mahi Mahalle",
       "url": "https://www.skills.google/public_profiles/ca635118-57c0-47e5-9410-761a2dd23006",
-      "profile_name": "Rhea Mahajan",
+      "profile_name": "Tanvi Chavan",
       "avatar_url": "",
       "badge_count": 10,
       "badges": [
@@ -7824,7 +7824,7 @@
       "phone": "",
       "mentor": "Vaidehi Patil",
       "url": "https://www.skills.google/public_profiles/f3128350-3345-4841-8a04-3c509c465f01",
-      "profile_name": "Sanika J",
+      "profile_name": "Sanika Joshi",
       "avatar_url": "",
       "badge_count": 10,
       "badges": [
@@ -11233,6 +11233,27 @@
       "rank": 145
     },
     {
+      "name": "Bhumika Tiwari",
+      "email": "agarwal.aman0211@gmail.com",
+      "phone": "",
+      "mentor": "Savani Bhosekar",
+      "url": "https://www.skills.google/public_profiles/d2c5b439-1297-4447-a0a3-1780a0b7caf9",
+      "profile_name": "Bhumika Tiwari",
+      "avatar_url": "",
+      "badge_count": 1,
+      "badges": [
+        {
+          "title": "The Basics of Google Cloud Compute",
+          "date": "Nov 30, 2026 EST",
+          "image": "https://cdn.qwiklabs.com/9lB99Ij%2BMz%2FyOV0484V995beQHBMMCw0kimBFfZVtcM%3D",
+          "link": "https://www.skills.google/public_profiles/d2c5b439-1297-4447-a0a3-1780a0b7caf9/badges/30035833"
+        }
+      ],
+      "status": "active",
+      "error": null,
+      "rank": 145
+    },
+    {
       "name": "Harsha Anand Ghate",
       "email": "ghateharsha16@gmail.com",
       "phone": "",
@@ -11435,20 +11456,6 @@
       "mentor": "Mentor",
       "url": "https://www.skills.google/public_profiles/7ac2b9ff-a317-49a6-b328-85bbfa902d33",
       "profile_name": "208_BHAVI SHAH",
-      "avatar_url": "",
-      "badge_count": 0,
-      "badges": [],
-      "status": "active",
-      "error": null,
-      "rank": "-"
-    },
-    {
-      "name": "Bhumika Tiwari",
-      "email": "agarwal.aman0211@gmail.com",
-      "phone": "",
-      "mentor": "Savani Bhosekar",
-      "url": "https://www.skills.google/public_profiles/d2c5b439-1297-4447-a0a3-1780a0b7caf9",
-      "profile_name": "Bhumika Tiwari",
       "avatar_url": "",
       "badge_count": 0,
       "badges": [],
